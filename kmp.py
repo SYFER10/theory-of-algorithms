@@ -16,4 +16,3 @@ def kmp_simple(text, p):
     return result
 
 
-print(kmp_simple("abababcabab", "abab"))  # [0, 2, 7]
